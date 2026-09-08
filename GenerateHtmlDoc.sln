@@ -7,6 +7,12 @@ Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "GenerateHtmlDoc", "Generate
 EndProject
 Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythonLoader", "PythonLoader\PythonLoader.pyproj", "{44ACEBD1-5B76-45AE-B6CF-840B8ADF1BF3}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Export", "Export", "{A7D6CAAA-2F8D-421A-A241-4083E1257ABB}"
+	ProjectSection(SolutionItems) = preProject
+		Export\AdventureWorks2019.html = Export\AdventureWorks2019.html
+		Export\AdventureWorksDW2019.html = Export\AdventureWorksDW2019.html
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
